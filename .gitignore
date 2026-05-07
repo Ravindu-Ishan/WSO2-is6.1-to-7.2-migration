@@ -1,0 +1,19 @@
+# WSO2 distribution zips
+*.zip
+
+# Secrets / credentials (never commit these)
+*.jks
+*.p12
+
+# Docker build artifacts
+**/__pycache__/
+**/target/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+.claude/

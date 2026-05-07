@@ -1,0 +1,32 @@
+[server]
+hostname = "localhost"
+node_ip = "127.0.0.1"
+base_path = "https://$ref{server.hostname}:${carbon.management.port}"
+
+[super_admin]
+username = "admin"
+password = "admin"
+create_admin_account = true
+
+[user_store]
+type = "database_unique_id"
+
+[database.identity_db]
+url = "jdbc:mysql://host.docker.internal:3306/wso2is_identity_db_mgrd?autoReconnect=true&amp;useSSL=false&amp;allowPublicKeyRetrieval=true"
+username = "root"
+password = "naruto2527"
+driver = "com.mysql.cj.jdbc.Driver"
+[database.identity_db.pool_options]
+validationQuery="SELECT 1"
+
+[database.shared_db]
+url = "jdbc:mysql://host.docker.internal:3306/wso2is_shared_db_mgrd?autoReconnect=true&amp;useSSL=false&amp;allowPublicKeyRetrieval=true"
+username = "root"
+password = "naruto2527"
+driver = "com.mysql.cj.jdbc.Driver"
+[database.shared_db.pool_options]
+validationQuery="SELECT 1"
+
+[keystore.primary]
+file_name = "wso2carbon.jks"
+password = "wso2carbon"
